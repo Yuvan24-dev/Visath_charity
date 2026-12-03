@@ -1,0 +1,14 @@
+# Dependencies and build output
+**/node_modules/
+**/dist/
+
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local uploads
+**/uploads/
+
+# Keep the local Docker Compose file out of this repository
+/docker-compose.yml

@@ -1,0 +1,32 @@
+@import "tailwindcss";
+/* Palette sampled from the Visath logo */
+@theme {
+  --color-navy-700: #0a5575;
+  --color-navy-900: #01435c;
+  --color-brand-50: #f1f9ee;
+  --color-brand-100: #dff0d6;
+  --color-brand-600: #1f7e2e;
+  --color-brand-700: #186524;
+  --color-lime: #94c825;
+}
+body {
+  @apply text-slate-800 bg-white antialiased;
+}
+h1,
+h2,
+h3 {
+  @apply text-navy-900;
+}
+.script {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-60 cursor-pointer;
+}
+.btn-ghost {
+  @apply inline-flex items-center justify-center rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium hover:bg-slate-50 cursor-pointer;
+}
+.input {
+  @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-100;
+}
