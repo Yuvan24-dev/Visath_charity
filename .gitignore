@@ -8,7 +8,7 @@
 !**/.env.example
 
 # Local uploads
-**/uploads/
+/backend/uploads/
 
 # Keep the local Docker Compose file out of this repository
 /docker-compose.yml
